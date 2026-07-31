@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+pydantic
+*cascade0827file:///c:/Users/dell/MoodFoof/backend/requirements.txt
